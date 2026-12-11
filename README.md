@@ -4,6 +4,8 @@
 
 ## Запуск
 
+https://vatalone.github.io/teg-project/
+
 Откройте `index.html` в современном браузере или запустите папку через Live Server в Visual Studio Code. Сборщик, npm-пакеты и внешние CDN не требуются.
 
 ## Структура
